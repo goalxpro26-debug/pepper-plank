@@ -18,14 +18,14 @@ Pack: dist/gd-upload/ (zip, 5 thumbnails, listing copy).
 
 ## Thumbnails (from real gameplay screenshots)
 
-- thumbnail_512x384.jpg: 61880 bytes, bold PEPPER PLANK title over
+- thumbnail_512x384.jpg: 57816 bytes, bold PEPPER PLANK title over
   the queue, plank and awning.
-- thumbnail_512x512.jpg: 71139 bytes, bold PEPPER PLANK title.
-- thumbnail_200x120.jpg: 6735 bytes, no added text, logo or buttons:
-  plank end, pepper string and the house door.
-- thumbnail_1280x720.jpg: 167446 bytes, title screen as rendered
+- thumbnail_512x512.jpg: 71131 bytes, bold PEPPER PLANK title.
+- thumbnail_200x120.jpg: 8988 bytes, no added text, logo or buttons:
+  the queue, cat, plank and awning.
+- thumbnail_1280x720.jpg: 168495 bytes, title screen as rendered
   in-game, no added title.
-- thumbnail_1280x550.jpg: 81571 bytes, no added title or buttons:
+- thumbnail_1280x550.jpg: 81485 bytes, no added title or buttons:
   queue, plank and pepper strings.
 - Exact aspect crops, no squeezing (tools/make_thumbnails.py).
 

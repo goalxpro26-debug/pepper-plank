@@ -37,11 +37,11 @@ def crop_exact(im, box, tw, th):
     return im.crop((x0, y0, x1, y1)).resize((tw, th), Image.LANCZOS)
 
 
-def add_title(im, lines, y_frac):
+def add_title(im, lines, y_frac, scale=0.16):
     """Bold outlined PEPPER PLANK title, one word per line."""
     d = ImageDraw.Draw(im)
     W, H = im.size
-    fs = int(W * 0.16)
+    fs = int(W * scale)
     fills = [(204, 42, 34), (34, 96, 62)]
     while True:
         font = ImageFont.truetype(FONT, fs)
@@ -74,13 +74,13 @@ def main():
     os.makedirs(out, exist_ok=True)
     jobs = [
         # Queue, plank, door and clouds. Title over the sky/hills.
-        ('thumbnail_512x384.jpg', (0, 48, 960, 560), 512, 384,
-         ['PEPPER', 'PLANK'], 0.24, None),
+        ('thumbnail_512x384.jpg', (2, 48, 770, 624), 512, 384,
+         ['PEPPER PLANK'], 0.11, None, 0.095),
         ('thumbnail_512x512.jpg', (40, 48, 900, 608), 512, 512,
          ['PEPPER', 'PLANK'], 0.20, None),
         # Front of queue + plank + door band, no added text, no
         # buttons (crop ends above the weight badges and cards).
-        ('thumbnail_200x120.jpg', (600, 170, 950, 380), 200, 120,
+        ('thumbnail_200x120.jpg', (250, 185, 750, 485), 200, 120,
          None, 0, None),
         # Title screen: PEPPER PLANK already rendered in-game.
         ('thumbnail_1280x720.jpg', (0, 0, 1136, 640), 1280, 720,
@@ -90,13 +90,15 @@ def main():
         ('thumbnail_1280x550.jpg', (150, 135, 1136, 385), 1280, 550,
          None, 0, None),
     ]
-    for name, box, tw, th, title, y_frac, srcname in jobs:
+    for job in jobs:
+        name, box, tw, th, title, y_frac, srcname = job[:7]
+        tscale = job[7] if len(job) > 7 else 0.16
         sim = Image.open(os.path.join(PROJ, srcname)).convert('RGB') \
             if srcname else im
         img = crop_exact(sim, box, tw, th)
         if title:
             img = img.convert('RGBA')
-            img = add_title(img, title, y_frac)
+            img = add_title(img, title, y_frac, tscale)
         save(img, os.path.join(out, name))
 
 
