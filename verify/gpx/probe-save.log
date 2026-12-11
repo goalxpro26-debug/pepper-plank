@@ -1,0 +1,6 @@
+boot1 {"screen":"title","level":"0","endless":"0","wave":"0","score":"0","delivered":"0","time":"0","paused":"0","muted":"0","auto":"0","mission":"","queue":"","front":"-","planks":"","selplank":"0","crossed":"0","peppers":"0","breaks":"0","fanleft":"0","fanused":"0","fails":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":""}
+after m attempt 0 muted 1
+waiting 20s for IDBFS sync...
+indexedDB databases: /data:21 stores=FILE_DATA FILE_DATA keys=["/data/.Defold","/data/.pepper_plank","/data/.pepper_plank/pepper_plank.save"]
+boot2 after reload muted= 1 {"screen":"title","level":"0","endless":"0","wave":"0","score":"0","delivered":"0","time":"0","paused":"0","muted":"1","auto":"0","mission":"","queue":"","front":"-","planks":"","selplank":"0","crossed":"0","peppers":"0","breaks":"0","fanleft":"0","fanused":"0","fails":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":""}
+PROBE PASS save persisted
