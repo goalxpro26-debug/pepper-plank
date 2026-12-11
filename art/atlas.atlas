@@ -1,0 +1,60 @@
+images {
+  image: "/art/awning.png"
+}
+images {
+  image: "/art/background.png"
+}
+images {
+  image: "/art/cloud.png"
+}
+images {
+  image: "/art/cracked.png"
+}
+images {
+  image: "/art/fan.png"
+}
+images {
+  image: "/art/lock.png"
+}
+images {
+  image: "/art/member_aunt.png"
+}
+images {
+  image: "/art/member_cat.png"
+}
+images {
+  image: "/art/member_cousin.png"
+}
+images {
+  image: "/art/member_dad.png"
+}
+images {
+  image: "/art/member_grandma.png"
+}
+images {
+  image: "/art/member_grandpa.png"
+}
+images {
+  image: "/art/member_kid.png"
+}
+images {
+  image: "/art/member_mum.png"
+}
+images {
+  image: "/art/member_uncle.png"
+}
+images {
+  image: "/art/particle.png"
+}
+images {
+  image: "/art/pepper.png"
+}
+images {
+  image: "/art/plank.png"
+}
+images {
+  image: "/art/star.png"
+}
+images {
+  image: "/art/title.png"
+}

@@ -1,0 +1,247 @@
+[
+  {
+    "name": "page loads, title state reported (Pepper Plank bundle)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"time\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"queue\":\"\",\"front\":\"-\",\"planks\":\"\",\"selplank\":\"0\",\"crossed\":\"0\",\"peppers\":\"0\",\"breaks\":\"0\",\"fanleft\":\"0\",\"fanused\":\"0\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"\"}"
+  },
+  {
+    "name": "canvas non-blank (title screenshot, distinct colors)",
+    "ok": true,
+    "detail": "distinct=2177"
+  },
+  {
+    "name": "GD SDK present (window.gdsdk object)",
+    "ok": true,
+    "detail": "{\"gdsdk\":\"object\",\"gdOptions\":\"object\",\"gameId\":\"PLACEHOLDER\",\"gdDefold\":\"object\",\"gdDefoldOnEvent\":\"function\"}"
+  },
+  {
+    "name": "GD_OPTIONS gameId is PLACEHOLDER",
+    "ok": true,
+    "detail": "gameId=PLACEHOLDER"
+  },
+  {
+    "name": "GD_DEFOLD.onEvent present",
+    "ok": true,
+    "detail": "{\"gdsdk\":\"object\",\"gdOptions\":\"object\",\"gameId\":\"PLACEHOLDER\",\"gdDefold\":\"object\",\"gdDefoldOnEvent\":\"function\"}"
+  },
+  {
+    "name": "SDK_READY in console logs",
+    "ok": true,
+    "detail": "logs=log: noMinijuegosSDK false | log: %c %c %c GameDistribution.com HTML5 SDK | Version: 1.43.63 %c %c %c background: #9854d8 background: #6c2ca7 color: #fff; background: #450f78; background: #6c2ca7 background: #9854d8 background: #ffffff | log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: SDK_READY, data: Object, source: core}"
+  },
+  {
+    "name": "HOW TO PLAY opens overlay (screen stays title)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"time\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"queue\":\"\",\"front\":\"-\",\"planks\":\"\",\"selplank\":\"0\",\"crossed\":\"0\",\"peppers\":\"0\",\"breaks\":\"0\",\"fanleft\":\"0\",\"fanused\":\"0\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"hit:4,ovl:false\"}"
+  },
+  {
+    "name": "GOT IT closes how-to overlay",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"time\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"queue\":\"\",\"front\":\"-\",\"planks\":\"\",\"selplank\":\"0\",\"crossed\":\"0\",\"peppers\":\"0\",\"breaks\":\"0\",\"fanleft\":\"0\",\"fanused\":\"0\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:6,ovl:true\"}"
+  },
+  {
+    "name": "U unlock accepted on title",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"time\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"queue\":\"\",\"front\":\"-\",\"planks\":\"\",\"selplank\":\"0\",\"crossed\":\"0\",\"peppers\":\"0\",\"breaks\":\"0\",\"fanleft\":\"0\",\"fanused\":\"0\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:6,ovl:true\"}"
+  },
+  {
+    "name": "level 1 loads (queue 2,4,1,6 planks 6,7,8 fan 3, 60s storm)",
+    "ok": true,
+    "detail": "level=1 time=59 queue=2,4,1,6 planks=6,7,8 fanleft=3 mission=Break no planks"
+  },
+  {
+    "name": "tap member reorders queue (dad to front, queue 6,2,4,1)",
+    "ok": true,
+    "detail": "front=dad queue=6,2,4,1 dbg=front:4:true"
+  },
+  {
+    "name": "tap plank card selects plank 2",
+    "ok": true,
+    "detail": "selplank=2 dbg=select:2:true:nil"
+  },
+  {
+    "name": "SEND crosses and wears plank by exact weight (7-6=1, pepper +50)",
+    "ok": true,
+    "detail": "crossed=1 planks=6,1,8 peppers=1 score=150 queue=2,4,1"
+  },
+  {
+    "name": "storm timer ticks down (game time tracks wall time)",
+    "ok": true,
+    "detail": "time 40 -> 30"
+  },
+  {
+    "name": "storm expiry loses the level (timer 0)",
+    "ok": true,
+    "detail": "screen=lose time=0 crossed=1"
+  },
+  {
+    "name": "TRY AGAIN restarts level 1 (queue and planks reset)",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"time\":\"58\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Break no planks\",\"queue\":\"2,4,1,6\",\"front\":\"kid\",\"planks\":\"6,7,8\",\"selplank\":\"1\",\"crossed\":\"0\",\"peppers\":\"0\",\"breaks\":\"0\",\"fanleft\":\"3\",\"fanused\":\"0\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:12,ovl:true\"}"
+  },
+  {
+    "name": "FAN blows storm back (+8s, uses 3->2)",
+    "ok": true,
+    "detail": "time 58 -> 61 fanleft=2"
+  },
+  {
+    "name": "fan sprite tap uses last use (fanleft 0, fanused 3)",
+    "ok": true,
+    "detail": "fanleft=0 fanused=3"
+  },
+  {
+    "name": "exhausted fan refuses (no time added, fanleft stays 0)",
+    "ok": true,
+    "detail": "time 67 -> 62 fanused=3"
+  },
+  {
+    "name": "pause key pauses in play",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"time\":\"62\",\"paused\":\"1\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Break no planks\",\"queue\":\"2,4,1,6\",\"front\":\"kid\",\"planks\":\"6,7,8\",\"selplank\":\"1\",\"crossed\":\"0\",\"peppers\":\"0\",\"breaks\":\"0\",\"fanleft\":\"0\",\"fanused\":\"3\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"fan:false:fan_dead\"}"
+  },
+  {
+    "name": "timer freezes while paused",
+    "ok": true,
+    "detail": "time 62 -> 62 after 4s paused"
+  },
+  {
+    "name": "pause key resumes in play",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"time\":\"59\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Break no planks\",\"queue\":\"2,4,1,6\",\"front\":\"kid\",\"planks\":\"6,7,8\",\"selplank\":\"1\",\"crossed\":\"0\",\"peppers\":\"0\",\"breaks\":\"0\",\"fanleft\":\"0\",\"fanused\":\"3\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"fan:false:fan_dead\"}"
+  },
+  {
+    "name": "mute toggle flips muted state in play",
+    "ok": true,
+    "detail": "muted 0 -> 1"
+  },
+  {
+    "name": "level 3 loads (queue 5,4,2,7,1 planks 5,8,9)",
+    "ok": true,
+    "detail": "level=3 queue=5,4,2,7,1 planks=5,8,9"
+  },
+  {
+    "name": "tap uncle brings him to front on L3",
+    "ok": true,
+    "detail": "front=uncle queue=7,5,4,2,1"
+  },
+  {
+    "name": "weak plank breaks (planks 0,8,9, uncle back in queue, nobody crossed)",
+    "ok": true,
+    "detail": "breaks=1 planks=0,8,9 queue=5,4,2,1,7 crossed=0"
+  },
+  {
+    "name": "broken plank cannot be selected again",
+    "ok": true,
+    "detail": "selplank=2 dbg=select:1:false:plank_gone"
+  },
+  {
+    "name": "autoplay turns on",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"150\",\"delivered\":\"0\",\"time\":\"54\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"1\",\"mission\":\"Break no planks\",\"queue\":\"2,1\",\"front\":\"kid\",\"planks\":\"0,7,8\",\"selplank\":\"2\",\"crossed\":\"1\",\"peppers\":\"1\",\"breaks\":\"0\",\"fanleft\":\"3\",\"fanused\":\"0\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:nil\"}"
+  },
+  {
+    "name": "autoplay wins L1 (everyone home, no-break mission)",
+    "ok": true,
+    "detail": "screen=win delivered=700 stars=3 missionok=1 crossed=4 peppers=1 breaks=0 time=50"
+  },
+  {
+    "name": "NEXT LEVEL starts level 2 after L1 win",
+    "ok": true,
+    "detail": "level=2 queue=3,3,6,1,4"
+  },
+  {
+    "name": "MENU returns to title",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"2\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"time\":\"50\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Deliver every pepper string\",\"queue\":\"3,3,6,1,4\",\"front\":\"grandma\",\"planks\":\"5,7,9\",\"selplank\":\"1\",\"crossed\":\"0\",\"peppers\":\"0\",\"breaks\":\"0\",\"fanleft\":\"3\",\"fanused\":\"0\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:2,ovl:false\"}"
+  },
+  {
+    "name": "level select opens from title",
+    "ok": true,
+    "detail": "{\"screen\":\"levels\",\"level\":\"2\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"time\":\"50\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Deliver every pepper string\",\"queue\":\"3,3,6,1,4\",\"front\":\"grandma\",\"planks\":\"5,7,9\",\"selplank\":\"1\",\"crossed\":\"0\",\"peppers\":\"0\",\"breaks\":\"0\",\"fanleft\":\"3\",\"fanused\":\"0\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:2,ovl:false\"}"
+  },
+  {
+    "name": "save unlocks next level in-session (L2 tile loads)",
+    "ok": true,
+    "detail": "level=2"
+  },
+  {
+    "name": "back to title from play",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"2\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"time\":\"56\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Deliver every pepper string\",\"queue\":\"3,3,6,1,4\",\"front\":\"grandma\",\"planks\":\"5,7,9\",\"selplank\":\"1\",\"crossed\":\"0\",\"peppers\":\"0\",\"breaks\":\"0\",\"fanleft\":\"3\",\"fanused\":\"0\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:2,ovl:false\"}"
+  },
+  {
+    "name": "autoplay off before endless",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"2\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"time\":\"56\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Deliver every pepper string\",\"queue\":\"3,3,6,1,4\",\"front\":\"grandma\",\"planks\":\"5,7,9\",\"selplank\":\"1\",\"crossed\":\"0\",\"peppers\":\"0\",\"breaks\":\"0\",\"fanleft\":\"3\",\"fanused\":\"0\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:2,ovl:false\"}"
+  },
+  {
+    "name": "endless mode starts (wave 1, 32s storm)",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"1\",\"score\":\"0\",\"delivered\":\"0\",\"time\":\"29\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Break no planks\",\"queue\":\"2,4,1,6\",\"front\":\"kid\",\"planks\":\"6,7,8\",\"selplank\":\"1\",\"crossed\":\"0\",\"peppers\":\"0\",\"breaks\":\"0\",\"fanleft\":\"3\",\"fanused\":\"0\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:3,ovl:false\"}"
+  },
+  {
+    "name": "endless wave 1 won by autoplay",
+    "ok": true,
+    "detail": "score=644 wave=1 crossed=4"
+  },
+  {
+    "name": "NEXT WAVE starts endless wave 2",
+    "ok": true,
+    "detail": "wave=2 queue=3,6,1,4,3"
+  },
+  {
+    "name": "pause key pauses in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"score\":\"0\",\"delivered\":\"0\",\"time\":\"28\",\"paused\":\"1\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Deliver every pepper string\",\"queue\":\"3,6,1,4,3\",\"front\":\"kid\",\"planks\":\"5,7,9\",\"selplank\":\"1\",\"crossed\":\"0\",\"peppers\":\"0\",\"breaks\":\"0\",\"fanleft\":\"3\",\"fanused\":\"0\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"hit:9,ovl:true\"}"
+  },
+  {
+    "name": "timer freezes while paused in endless",
+    "ok": true,
+    "detail": "time 29 -> 28"
+  },
+  {
+    "name": "pause key resumes in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"score\":\"0\",\"delivered\":\"0\",\"time\":\"26\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Deliver every pepper string\",\"queue\":\"3,6,1,4,3\",\"front\":\"kid\",\"planks\":\"5,7,9\",\"selplank\":\"1\",\"crossed\":\"0\",\"peppers\":\"0\",\"breaks\":\"0\",\"fanleft\":\"3\",\"fanused\":\"0\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:9,ovl:true\"}"
+  },
+  {
+    "name": "mute toggle flips muted state in endless",
+    "ok": true,
+    "detail": "muted 1 -> 0"
+  },
+  {
+    "name": "endless fail 1 counted (fails=1)",
+    "ok": true,
+    "detail": "fails=1 wave=1"
+  },
+  {
+    "name": "endless fail 2 counted (fails=2)",
+    "ok": true,
+    "detail": "fails=2 wave=2"
+  },
+  {
+    "name": "endless fail 3 counted (fails=3)",
+    "ok": true,
+    "detail": "fails=3 wave=3"
+  },
+  {
+    "name": "endless run ends after 3 failed waves (3 fails)",
+    "ok": true,
+    "detail": "fails=3 screen=lose"
+  },
+  {
+    "name": "run-over NEW RUN restarts endless at wave 1",
+    "ok": true,
+    "detail": "screen=play wave=1"
+  },
+  {
+    "name": "back to title after endless",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"1\",\"score\":\"0\",\"delivered\":\"0\",\"time\":\"28\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Break no planks\",\"queue\":\"2,4,1,6\",\"front\":\"kid\",\"planks\":\"6,7,8\",\"selplank\":\"1\",\"crossed\":\"0\",\"peppers\":\"0\",\"breaks\":\"0\",\"fanleft\":\"3\",\"fanused\":\"0\",\"fails\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:2,ovl:false\"}"
+  },
+  {
+    "name": "no page/console errors (excluding GD SDK network noise)",
+    "ok": true,
+    "detail": ""
+  }
+]

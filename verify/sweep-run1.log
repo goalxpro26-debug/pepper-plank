@@ -1,0 +1,47 @@
+expected bot scores: {"1":696,"2":794,"3":840,"4":886,"5":934,"6":1030,"7":1026,"8":1124,"9":1170,"10":1268,"11":1312,"12":1362}
+CONSOLE-ERROR: Failed to load resource: the server responded with a status of 404 (File not found)
+CONSOLE-ERROR: Failed to load resource: the server responded with a status of 404 (File not found)
+title: {"screen":"title","level":"0","endless":"0","wave":"0","score":"0","delivered":"0","time":"0","paused":"0","muted":"0","auto":"0","mission":"","queue":"","front":"-","planks":"","selplank":"0","crossed":"0","peppers":"0","breaks":"0","fanleft":"0","fanused":"0","fails":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":""}
+CONSOLE-ERROR: %c %c  background: #ffce59 background: #649ff1 HeaderLift service response error: {"message":"Failed to execute 'json' on 'Response': Unexpected end of JSON input"}
+unlocked all levels
+CONSOLE-ERROR: Access to fetch at 'https://pub.headerlift.com/opphb?page_url=localhost:8909&page_type=gd&page_width=1136&aid=PLACEHOLDER' from origin 'http://localhost:8909' has been blocked by CORS policy: No 'Acce
+CONSOLE-ERROR: Failed to load resource: net::ERR_FAILED
+CONSOLE-ERROR: Error: Blocked: https://pub.headerlift.com/opphb
+L1 started: queue=2,4,1,6 planks=6,7,8 time=55 mission=Break no planks fanleft=3
+L1 WIN: score=696 (expected 696, within 5%) stars=3 missionok=1 crossed=4 peppers=1 breaks=0 time=48
+L2 started: queue=3,3,6,1,4 planks=5,7,9 time=59 mission=Deliver every pepper string fanleft=3
+L2 WIN: score=798 (expected 794, within 5%) stars=3 missionok=1 crossed=5 peppers=1 breaks=0 time=49
+L3 started: queue=5,4,2,7,1 planks=5,8,9 time=56 mission=Finish with 15s or more left fanleft=3
+L3 WIN: score=842 (expected 840, within 5%) stars=3 missionok=1 crossed=5 peppers=2 breaks=0 time=46
+L4 started: queue=5,1,5,2,3,6 planks=6,8,9 time=56 mission=Use the fan at most once fanleft=3
+L4 WIN: score=892 (expected 886, within 5%) stars=3 missionok=1 crossed=6 peppers=1 breaks=0 time=46
+L5 started: queue=6,3,4,4,5,1 planks=6,8,10 time=53 mission=Break no planks fanleft=2
+L5 WIN: score=936 (expected 934, within 5%) stars=3 missionok=1 crossed=6 peppers=2 breaks=0 time=43
+L6 started: queue=6,3,1,6,2,5,2 planks=7,9,11 time=53 mission=Deliver every pepper string fanleft=2
+L6 WIN: score=1032 (expected 1030, within 5%) stars=3 missionok=1 crossed=7 peppers=2 breaks=0 time=41
+L7 started: queue=2,7,4,2,4,5,3 planks=7,10,12 time=53 mission=Finish with 15s or more left fanleft=2
+L7 WIN: score=1030 (expected 1026, within 5%) stars=3 missionok=1 crossed=7 peppers=2 breaks=0 time=40
+L8 started: queue=4,1,6,2,6,4,4,2 planks=8,11,13 time=51 mission=Use the fan at most once fanleft=2
+L8 WIN: score=1126 (expected 1124, within 5%) stars=3 missionok=1 crossed=8 peppers=2 breaks=0 time=38
+L9 started: queue=4,7,3,4,1,5,5,3 planks=9,11,14 time=49 mission=Break no planks fanleft=1
+L9 WIN: score=1176 (expected 1170, within 5%) stars=3 missionok=1 crossed=8 peppers=3 breaks=0 time=38
+L10 started: queue=4,5,2,6,2,5,2,4,4 planks=9,13,15 time=50 mission=Deliver every pepper string fanleft=1
+L10 WIN: score=1274 (expected 1268, within 5%) stars=3 missionok=1 crossed=9 peppers=3 breaks=0 time=37
+L11 started: queue=3,4,7,1,6,3,2,4,5 planks=10,12,15 time=47 mission=Finish with 15s or more left fanleft=1
+L11 WIN: score=1316 (expected 1312, within 5%) stars=3 missionok=1 crossed=9 peppers=4 breaks=0 time=33
+L12 started: queue=5,1,5,7,4,2,4,5,3 planks=10,13,16 time=47 mission=Use the fan at most once fanleft=1
+L12 WIN: score=1358 (expected 1362, within 5%) stars=3 missionok=1 crossed=9 peppers=5 breaks=0 time=29
+
+SWEEP: 12/12 levels won by autoplay, 12/12 scores within 5% of mirror
+L1 WIN  score=696 expected=696 stars=3 missionok=true crossed=4 peppers=1 breaks=0 time_left=48 mission=Break no planks
+L2 WIN  score=798 expected=794 stars=3 missionok=true crossed=5 peppers=1 breaks=0 time_left=49 mission=Deliver every pepper string
+L3 WIN  score=842 expected=840 stars=3 missionok=true crossed=5 peppers=2 breaks=0 time_left=46 mission=Finish with 15s or more left
+L4 WIN  score=892 expected=886 stars=3 missionok=true crossed=6 peppers=1 breaks=0 time_left=46 mission=Use the fan at most once
+L5 WIN  score=936 expected=934 stars=3 missionok=true crossed=6 peppers=2 breaks=0 time_left=43 mission=Break no planks
+L6 WIN  score=1032 expected=1030 stars=3 missionok=true crossed=7 peppers=2 breaks=0 time_left=41 mission=Deliver every pepper string
+L7 WIN  score=1030 expected=1026 stars=3 missionok=true crossed=7 peppers=2 breaks=0 time_left=40 mission=Finish with 15s or more left
+L8 WIN  score=1126 expected=1124 stars=3 missionok=true crossed=8 peppers=2 breaks=0 time_left=38 mission=Use the fan at most once
+L9 WIN  score=1176 expected=1170 stars=3 missionok=true crossed=8 peppers=3 breaks=0 time_left=38 mission=Break no planks
+L10 WIN  score=1274 expected=1268 stars=3 missionok=true crossed=9 peppers=3 breaks=0 time_left=37 mission=Deliver every pepper string
+L11 WIN  score=1316 expected=1312 stars=3 missionok=true crossed=9 peppers=4 breaks=0 time_left=33 mission=Finish with 15s or more left
+L12 WIN  score=1358 expected=1362 stars=3 missionok=true crossed=9 peppers=5 breaks=0 time_left=29 mission=Use the fan at most once
